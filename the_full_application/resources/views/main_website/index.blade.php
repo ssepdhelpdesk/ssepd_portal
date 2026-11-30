@@ -222,18 +222,17 @@
          </button></a>
       </div>
       <!-- Disability Day 2026 – Stall Registration -->
-      <div class="service-card" data-keywords="disability day 2026 stall registration exhibition event soa university persons with disabilities">
+      <!-- <div class="service-card" data-keywords="disability day 2026 stall registration exhibition event soa university persons with disabilities">
          <div class="service-icon-wrap">
             <i class="fa-solid fa-store"></i>
          </div>
          <div class="service-details">
             <h3 class="service-title">Disability Day 2026 – Stall Registration</h3>
-            <!-- <p class="service-desc">Register your organization for stall participation in the International Day of Persons with Disabilities – 2026 event at S'O'A University, scheduled from 01 December to 03 December 2026.</p> -->
          </div>
          <a href="{{ route('disability_day.registration') }}"><button class="btn-service-action" aria-label="Open Disability Day 2026 Stall Registration">
          Register Stall <i class="fa-solid fa-arrow-right-long"></i>
          </button></a>
-      </div>
+      </div> -->
       <!-- Disability Day 2026 – Participant Registration -->
       <div class="service-card" data-keywords="disability day 2026 participant registration exhibition event soa university persons with disabilities">
          <div class="service-icon-wrap">
