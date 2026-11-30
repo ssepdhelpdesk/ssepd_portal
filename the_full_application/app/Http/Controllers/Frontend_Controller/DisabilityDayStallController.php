@@ -100,9 +100,9 @@ class DisabilityDayStallController extends Controller
 
             return redirect()->back()->with('error', 'Stall Registration date Completed');
 
-            /*DisabilityDayStallRegistration::create($data);
+            DisabilityDayStallRegistration::create($data);
 
-            return redirect()->back()->with('success', 'Your stall application for the International Day of Persons with Disabilities 2025 has been successfully submitted. Please save your Registration Number for future reference: <span style="color:red; font-weight:bold;">' . $stallSystemGenRegNo . '</span>');*/
+            return redirect()->back()->with('success', 'Your stall application for the International Day of Persons with Disabilities 2025 has been successfully submitted. Please save your Registration Number for future reference: <span style="color:red; font-weight:bold;">' . $stallSystemGenRegNo . '</span>');
 
         } catch (\Exception $e) {
             return redirect()->back()

@@ -485,9 +485,9 @@
                             <div class="text-muted small">
                                 <i class="fas fa-lock me-1"></i> All submitted information is encrypted and handled under official SSEPD IT security policies.
                             </div>
-                            <!-- <button type="submit" class="btn btn-primary btn-lg px-4" id="submitBtn">
+                            <button type="submit" class="btn btn-primary btn-lg px-4" id="submitBtn">
                                 <i class="fas fa-paper-plane me-1"></i> Submit Stall Registration
-                            </button> -->
+                            </button>
                         </div>
                     </div>
                 </form>
