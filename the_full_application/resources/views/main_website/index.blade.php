@@ -169,6 +169,19 @@
          Open Portal <i class="fa-solid fa-arrow-right-long"></i>
          </button></a>
       </div>
+      <!-- SSEPD Paridarshan Portal -->
+      <div class="service-card" data-keywords="therapeutic centre portal clinics assessment physio occupational therapy">
+         <div class="service-icon-wrap">
+            <i class="fa-solid fa-heart-pulse"></i>
+         </div>
+         <div class="service-details">
+            <h3 class="service-title">SSEPD Paridarshan Portal</h3>
+            <!-- <p class="service-desc">A unified platform for all Therapeutic Centre functioning under the SSEPD Department.</p> -->
+         </div>
+         <a href="https://darpan.ssepdit.in/login" target="_blank"><button class="btn-service-action" aria-label="Open Therapeutic Centre Portal">
+         Open Portal <i class="fa-solid fa-arrow-right-long"></i>
+         </button></a>
+      </div>
       <!-- Institute Management Portal -->
       <div class="service-card" data-keywords="institute management portal ngo tracker vendor audit records">
          <div class="service-icon-wrap">

@@ -1,7 +1,7 @@
 cd /e/XAMPP/htdocs/ssepd_portal
 git status
 git add .
-git commit -m "Disability Day Stall Registration date Completed 30-11-2026"
+git commit -m "Field Visit (ODK Tool) 11-12-2026"
 git push origin main
 
 git clone https://admin_ssepd@bitbucket.org/admin_ssepd/ssepd_portal.git
@@ -11,6 +11,27 @@ git clone https://admin_ssepd@bitbucket.org/admin_ssepd/siepv3.git
 git pull origin main
 
 /////////////////////////////////////////////////////
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\Waris-PC> ssh root@192.168.1.42
+root@192.168.1.42's password:
+Last login: Tue Dec  8 19:08:41 2026 from 192.168.1.39
+[root@localhost ~]# cd /var/www/html/ssepd_darpan
+[root@localhost ssepd_darpan]#
+
+/beast mode
+this is part 1, and wait for part 2
+
+/beast mode
+you have already part 1, this is part 2, and wait for part 3
+
+/beast mode
+this is part 3, now you have all part 1 and part 2 and part 3 for your proper analysis
+//////////////////////////////////////////////////
+
+
+
 ALTER TABLE `ssepd_pensions` CHANGE `father_husband_name` `father_husband_name` VARCHAR(250) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL;
 
 ALTER TABLE `ssepd_pensions` CHANGE `applicant_name` `applicant_name` VARCHAR(250) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL;
